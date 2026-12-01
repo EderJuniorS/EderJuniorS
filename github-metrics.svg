@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            198 Commits
+                            199 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -225,14 +225,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="233.26593753371233" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="233.26593753371233" y="0" width="80.04258628361521" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="313.30852381732757" y="0" width="57.88530032059121" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="371.19382413791874" y="0" width="40.501691345794086" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="411.6955154837129" y="0" width="26.835249496494196" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="438.5307649802071" y="0" width="21.11921167337413" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.6499766535812" y="0" width="0.2320861871276548" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="459.88206284070884" y="0" width="0.11793715929120217" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="258.30627899479305" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="258.30627899479305" y="0" width="70.62823373766483" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="328.9345127324579" y="0" width="51.077016758696715" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="380.01152949115465" y="0" width="37.29264779366474" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="417.3041772848194" y="0" width="23.751730331983946" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="441.0559076168033" y="0" width="18.63523766132507" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.6911452781284" y="0" width="0.20478895339106312" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="459.8959342315194" y="0" width="0.10406576848055113" height="8" fill="#427819"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -287,7 +287,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 30 Nov 2026, 02:02:11 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 1 Dec 2026, 09:57:49 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
